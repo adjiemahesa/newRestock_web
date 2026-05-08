@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "home": "Home",
+    "profile": "Profile",
+    "business": "Our Business",
+    "investor": "Investor Relations",
+    "esg": "ESG",
+    "news": "News",
+    "career": "Career",
+    "contact": "Contact",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "badge": "SME-Focused Fintech Platform",
+    "title": "We are SME-focused<br><span class=\"text-accent\">financial & technology</span><br>partner",
+    "subtitle": "Offering digital products and ecosystem that grow with our client needs — from P2P Lending to Supply Chain Solutions.",
+    "ctaLearn": "Learn More",
+    "ctaBusiness": "Our Business",
+    "scroll": "Scroll"
+  },
+  "methodology": {
+    "label": "Methodology",
+    "title": "How We Did It",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "why": {
+    "label": "Our Purpose",
+    "title": "Why We<br>Do It",
+    "titlePlain": "Why We Do It"
+  },
+  "products": {
+    "label": "Ecosystem",
+    "title": "Our Products",
+    "subtitle": "A closed-loop ecosystem from financing to data analytics, designed to grow with your business.",
+    "learnMore": "Learn more",
+    "p2p": { "title": "P2P Lending", "desc": "Inventory-based financing as our core business model, empowering SMEs to restock and grow." },
+    "it": { "title": "IT Solution", "desc": "Integrated e-commerce solutions and credit scoring partnership for modern businesses." },
+    "supply": { "title": "Supply Chain", "desc": "Warehouse, fulfilment, and supplier aggregation services for seamless operations." },
+    "bigdata": { "title": "Big Data", "desc": "Multi-data aggregation, validation, and robust SME credit scoring for lending partners." }
+  },
+  "stats": {
+    "label": "Impact",
+    "title": "Growing Together",
+    "smes": "SMEs Funded",
+    "loans": "Loans Disbursed",
+    "retention": "Customer Retention",
+    "npl": "NPL Ratio"
+  },
+  "contact": {
+    "label": "Get Started",
+    "title": "Ready to<br>Grow With Us?",
+    "subtitle": "Join hundreds of SMEs who have scaled their business with RestockTech's integrated financial and technology ecosystem.",
+    "quickApproval": "Quick approval process",
+    "competitiveRates": "Competitive interest rates",
+    "supplyChainSupport": "Integrated supply chain support",
+    "form": {
+      "name": "Your Name",
+      "businessName": "Business Name",
+      "industry": "Industry",
+      "email": "Email",
+      "phone": "Phone",
+      "salesChannel": "Sales Channel",
+      "needs": "Business Needs",
+      "social": "Social Media & Marketplace",
+      "submit": "Submit",
+      "success": "Thank you! Our team will get in contact with you shortly.",
+      "error": "Please fill all required fields correctly."
+    }
+  },
+  "footer": {
+    "company": "Company",
+    "newsletter": "Newsletter",
+    "subscribe": "Subscribe",
+    "newsletterSuccess": "Thanks, your email has been submitted.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2026 PT. Cerita Restock Teknologi Amannah. All rights reserved."
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "home": "Home",
+    "download": "Download",
+    "apply": "Apply"
+  }
+}

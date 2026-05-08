@@ -1,0 +1,221 @@
+<!-- Navbar Component -->
+<header id="nav-header" class="fixed top-0 left-0 right-0 z-50 navbar-transparent transition-all duration-300">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 h-16 flex items-center justify-between" aria-label="Main navigation">
+    
+    <!-- Logo -->
+    <a href="index.html" class="flex items-center gap-2 shrink-0" aria-label="RestockTech Home">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
+          <span class="text-white font-bold text-sm">RT</span>
+        </div>
+        <span class="text-text-heading font-semibold text-lg tracking-tight">Restock<span class="text-primary">Tech</span></span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden lg:flex items-center gap-1">
+      
+      <a href="index.html" class="nav-link px-4 py-2 text-text-body hover:text-primary text-sm font-medium tracking-wide transition-colors duration-200">Home</a>
+
+      <!-- Profile Dropdown -->
+      <div class="nav-item relative">
+        <button class="nav-link px-4 py-2 text-text-body hover:text-primary text-sm font-medium tracking-wide transition-colors duration-200 flex items-center gap-1" aria-expanded="false" aria-haspopup="true">
+          Profile
+          <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="nav-dropdown absolute top-full left-0 mt-2 w-56 py-2 bg-white border border-card-border rounded-card shadow-card">
+          <a href="pages/profile/about.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">About Us</a>
+          <a href="pages/profile/company-history.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Company History</a>
+          <a href="pages/profile/vision-mission-values.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Vision, Mission & Values</a>
+          <a href="pages/profile/corporate-structure.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Corporate Structure</a>
+          <a href="pages/profile/organization-structure.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Organization Structure</a>
+          <div class="my-1 border-t border-card-border"></div>
+          <a href="pages/profile/board-of-commissioners.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Board of Commissioners</a>
+          <a href="pages/profile/board-of-directors.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Board of Directors</a>
+          <a href="pages/profile/articles-of-association.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Articles of Association</a>
+        </div>
+      </div>
+
+      <!-- Our Business Dropdown -->
+      <div class="nav-item relative">
+        <button class="nav-link px-4 py-2 text-text-body hover:text-primary text-sm font-medium tracking-wide transition-colors duration-200 flex items-center gap-1" aria-expanded="false" aria-haspopup="true">
+          Our Business
+          <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="nav-dropdown absolute top-full left-0 mt-2 w-56 py-2 bg-white border border-card-border rounded-card shadow-card">
+          <a href="pages/business/p2p-lending.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">P2P Lending</a>
+          <a href="pages/business/it-solution.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">IT Solution</a>
+          <a href="pages/business/supply-chain-solution.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Supply Chain Solution</a>
+          <a href="pages/business/big-data-aggregator.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Big Data Aggregator</a>
+        </div>
+      </div>
+
+      <!-- Investor Relations Dropdown -->
+      <div class="nav-item relative">
+        <button class="nav-link px-4 py-2 text-text-body hover:text-primary text-sm font-medium tracking-wide transition-colors duration-200 flex items-center gap-1" aria-expanded="false" aria-haspopup="true">
+          Investor Relations
+          <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="nav-dropdown absolute top-full left-0 mt-2 w-56 py-2 bg-white border border-card-border rounded-card shadow-card max-h-96 overflow-y-auto">
+          <a href="pages/investor/shareholders.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Shareholders Information</a>
+          <a href="pages/investor/financial-highlights.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Financial Highlights</a>
+          <a href="pages/investor/financial-statement.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Financial Statement</a>
+          <a href="pages/investor/corporate-update.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Corporate Update</a>
+          <a href="pages/investor/annual-report.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Annual Report</a>
+          <a href="pages/investor/prospectus.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Prospectus</a>
+          <a href="pages/investor/supporting-professionals.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Supporting Professionals</a>
+          <a href="pages/investor/general-meeting.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">General Meeting of Shareholders</a>
+          <a href="pages/investor/shares-information.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Shares Information</a>
+          <a href="pages/investor/dividend-policy.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Dividend Policy</a>
+        </div>
+      </div>
+
+      <!-- ESG Dropdown -->
+      <div class="nav-item relative">
+        <button class="nav-link px-4 py-2 text-text-body hover:text-primary text-sm font-medium tracking-wide transition-colors duration-200 flex items-center gap-1" aria-expanded="false" aria-haspopup="true">
+          ESG
+          <svg class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="nav-dropdown absolute top-full left-0 mt-2 w-56 py-2 bg-white border border-card-border rounded-card shadow-card max-h-96 overflow-y-auto">
+          <a href="pages/esg/environment.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Environment</a>
+          <a href="pages/esg/csr-activities.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">CSR Activities</a>
+          <div class="my-1 border-t border-card-border"></div>
+          <a href="pages/esg/code-of-ethics.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Code of Ethics</a>
+          <a href="pages/esg/boc-charter.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">BOC Charter</a>
+          <a href="pages/esg/bod-charter.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">BOD Charter</a>
+          <a href="pages/esg/audit-committee.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Audit Committee</a>
+          <a href="pages/esg/corporate-secretary.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Corporate Secretary</a>
+          <a href="pages/esg/internal-audit.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Internal Audit</a>
+          <a href="pages/esg/risk-management.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Risk Management</a>
+          <a href="pages/esg/whistle-blowing-system.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Whistle Blowing System</a>
+          <a href="pages/esg/anti-corruption-policy.html" class="block px-4 py-2.5 text-sm text-text-body hover:text-primary hover:bg-bg-alt transition-colors">Anti Corruption Policy</a>
+        </div>
+      </div>
+
+      <a href="pages/news.html" class="nav-link px-4 py-2 text-text-body hover:text-primary text-sm font-medium tracking-wide transition-colors duration-200">News</a>
+      <a href="pages/career.html" class="nav-link px-4 py-2 text-text-body hover:text-primary text-sm font-medium tracking-wide transition-colors duration-200">Career</a>
+      <a href="pages/contact.html" class="nav-link px-4 py-2 text-text-body hover:text-primary text-sm font-medium tracking-wide transition-colors duration-200">Contact</a>
+    </div>
+
+    <!-- Right side: Language + CTA + Hamburger -->
+    <div class="flex items-center gap-3">
+      <!-- Language Switcher -->
+      <div class="hidden sm:flex items-center text-xs font-medium">
+        <button id="lang-en" class="px-2 py-1 text-primary font-semibold transition-colors" onclick="switchLang('en')">EN</button>
+        <span class="text-card-border">|</span>
+        <button id="lang-id" class="px-2 py-1 text-text-body hover:text-primary transition-colors" onclick="switchLang('id')">ID</button>
+      </div>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="hidden lg:inline-flex items-center gap-2 px-5 py-2 bg-primary text-text-light text-sm font-semibold rounded-pill hover:bg-primary/90 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary">
+        Get Started
+      </a>
+
+      <!-- Mobile Hamburger -->
+      <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 flex items-center justify-center text-text-heading hover:text-primary transition-colors" aria-label="Toggle menu" aria-expanded="false">
+        <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobile-menu" class="mobile-menu fixed inset-0 top-16 bg-white/98 backdrop-blur-sm z-40 lg:hidden overflow-y-auto">
+    <div class="px-6 py-8 space-y-2">
+      <a href="index.html" class="block px-4 py-3 text-text-heading font-medium rounded-card hover:bg-bg-alt transition-colors">Home</a>
+      
+      <!-- Mobile Accordion: Profile -->
+      <div class="mobile-accordion">
+        <button class="mobile-accordion-trigger w-full flex items-center justify-between px-4 py-3 text-text-heading font-medium rounded-card hover:bg-bg-alt transition-colors">
+          Profile
+          <svg class="w-4 h-4 text-text-body transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content">
+          <a href="pages/profile/about.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">About Us</a>
+          <a href="pages/profile/company-history.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Company History</a>
+          <a href="pages/profile/vision-mission-values.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Vision, Mission & Values</a>
+          <a href="pages/profile/corporate-structure.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Corporate Structure</a>
+          <a href="pages/profile/organization-structure.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Organization Structure</a>
+          <a href="pages/profile/board-of-commissioners.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Board of Commissioners</a>
+          <a href="pages/profile/board-of-directors.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Board of Directors</a>
+          <a href="pages/profile/articles-of-association.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Articles of Association</a>
+        </div>
+      </div>
+
+      <!-- Mobile Accordion: Our Business -->
+      <div class="mobile-accordion">
+        <button class="mobile-accordion-trigger w-full flex items-center justify-between px-4 py-3 text-text-heading font-medium rounded-card hover:bg-bg-alt transition-colors">
+          Our Business
+          <svg class="w-4 h-4 text-text-body transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content">
+          <a href="pages/business/p2p-lending.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">P2P Lending</a>
+          <a href="pages/business/it-solution.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">IT Solution</a>
+          <a href="pages/business/supply-chain-solution.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Supply Chain Solution</a>
+          <a href="pages/business/big-data-aggregator.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Big Data Aggregator</a>
+        </div>
+      </div>
+
+      <!-- Mobile Accordion: Investor -->
+      <div class="mobile-accordion">
+        <button class="mobile-accordion-trigger w-full flex items-center justify-between px-4 py-3 text-text-heading font-medium rounded-card hover:bg-bg-alt transition-colors">
+          Investor Relations
+          <svg class="w-4 h-4 text-text-body transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content">
+          <a href="pages/investor/shareholders.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Shareholders Information</a>
+          <a href="pages/investor/financial-highlights.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Financial Highlights</a>
+          <a href="pages/investor/financial-statement.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Financial Statement</a>
+          <a href="pages/investor/corporate-update.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Corporate Update</a>
+          <a href="pages/investor/annual-report.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Annual Report</a>
+          <a href="pages/investor/prospectus.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Prospectus</a>
+          <a href="pages/investor/supporting-professionals.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Supporting Professionals</a>
+          <a href="pages/investor/general-meeting.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">General Meeting of Shareholders</a>
+          <a href="pages/investor/shares-information.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Shares Information</a>
+          <a href="pages/investor/dividend-policy.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Dividend Policy</a>
+        </div>
+      </div>
+
+      <!-- Mobile Accordion: ESG -->
+      <div class="mobile-accordion">
+        <button class="mobile-accordion-trigger w-full flex items-center justify-between px-4 py-3 text-text-heading font-medium rounded-card hover:bg-bg-alt transition-colors">
+          ESG
+          <svg class="w-4 h-4 text-text-body transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div class="accordion-content">
+          <a href="pages/esg/environment.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Environment</a>
+          <a href="pages/esg/csr-activities.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">CSR Activities</a>
+          <a href="pages/esg/code-of-ethics.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Code of Ethics</a>
+          <a href="pages/esg/boc-charter.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">BOC Charter</a>
+          <a href="pages/esg/bod-charter.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">BOD Charter</a>
+          <a href="pages/esg/audit-committee.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Audit Committee</a>
+          <a href="pages/esg/corporate-secretary.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Corporate Secretary</a>
+          <a href="pages/esg/internal-audit.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Internal Audit</a>
+          <a href="pages/esg/risk-management.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Risk Management</a>
+          <a href="pages/esg/whistle-blowing-system.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Whistle Blowing System</a>
+          <a href="pages/esg/anti-corruption-policy.html" class="block px-4 py-2.5 pl-8 text-sm text-text-body hover:text-primary transition-colors">Anti Corruption Policy</a>
+        </div>
+      </div>
+
+      <a href="pages/news.html" class="block px-4 py-3 text-text-heading font-medium rounded-card hover:bg-bg-alt transition-colors">News</a>
+      <a href="pages/career.html" class="block px-4 py-3 text-text-heading font-medium rounded-card hover:bg-bg-alt transition-colors">Career</a>
+      <a href="pages/contact.html" class="block px-4 py-3 text-text-heading font-medium rounded-card hover:bg-bg-alt transition-colors">Contact</a>
+
+      <!-- Mobile Language Switcher -->
+      <div class="pt-6 border-t border-card-border mt-4">
+        <div class="flex items-center gap-3 px-4 text-sm font-medium">
+          <button class="text-primary font-semibold" onclick="switchLang('en')">English</button>
+          <span class="text-card-border">|</span>
+          <button class="text-text-body hover:text-primary transition-colors" onclick="switchLang('id')">Bahasa Indonesia</button>
+        </div>
+      </div>
+
+      <!-- Mobile CTA -->
+      <div class="pt-4">
+        <a href="#contact" class="block text-center px-6 py-3 bg-primary text-text-light font-semibold rounded-pill hover:bg-primary/90 transition-all">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </div>
+</header>

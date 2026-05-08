@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "profile": "Profil",
+    "business": "Bisnis Kami",
+    "investor": "Hubungan Investor",
+    "esg": "ESG",
+    "news": "Berita",
+    "career": "Karir",
+    "contact": "Kontak",
+    "getStarted": "Mulai Sekarang"
+  },
+  "hero": {
+    "badge": "Platform Fintech Berfokus UMKM",
+    "title": "Kami adalah mitra<br><span class=\"text-accent\">keuangan & teknologi</span><br>berfokus UMKM",
+    "subtitle": "Menyediakan produk digital dan ekosistem yang tumbuh sesuai kebutuhan klien kami — dari P2P Lending hingga Solusi Supply Chain.",
+    "ctaLearn": "Pelajari Lebih Lanjut",
+    "ctaBusiness": "Bisnis Kami",
+    "scroll": "Gulir"
+  },
+  "methodology": {
+    "label": "Metodologi",
+    "title": "Bagaimana Kami Melakukannya",
+    "prev": "Sebelumnya",
+    "next": "Selanjutnya"
+  },
+  "why": {
+    "label": "Tujuan Kami",
+    "title": "Mengapa Kami<br>Melakukannya",
+    "titlePlain": "Mengapa Kami Melakukannya"
+  },
+  "products": {
+    "label": "Ekosistem",
+    "title": "Produk Kami",
+    "subtitle": "Ekosistem tertutup dari pembiayaan hingga analitik data, dirancang untuk tumbuh bersama bisnis Anda.",
+    "learnMore": "Selengkapnya",
+    "p2p": { "title": "P2P Lending", "desc": "Pembiayaan berbasis inventaris sebagai model bisnis inti kami, memberdayakan UMKM untuk restock dan berkembang." },
+    "it": { "title": "Solusi IT", "desc": "Solusi e-commerce terintegrasi dan kemitraan credit scoring untuk bisnis modern." },
+    "supply": { "title": "Supply Chain", "desc": "Layanan gudang, fulfilment, dan agregasi supplier untuk operasional yang mulus." },
+    "bigdata": { "title": "Big Data", "desc": "Agregasi multi-data, validasi, dan credit scoring UMKM yang kokoh untuk mitra lending." }
+  },
+  "stats": {
+    "label": "Dampak",
+    "title": "Bertumbuh Bersama",
+    "smes": "UMKM Didanai",
+    "loans": "Pinjaman Disalurkan",
+    "retention": "Retensi Pelanggan",
+    "npl": "Rasio NPL"
+  },
+  "contact": {
+    "label": "Mulai Sekarang",
+    "title": "Siap Untuk<br>Bertumbuh Bersama Kami?",
+    "subtitle": "Bergabunglah dengan ratusan UMKM yang telah mengembangkan bisnis mereka dengan ekosistem keuangan dan teknologi terintegrasi RestockTech.",
+    "quickApproval": "Proses persetujuan cepat",
+    "competitiveRates": "Suku bunga kompetitif",
+    "supplyChainSupport": "Dukungan supply chain terintegrasi",
+    "form": {
+      "name": "Nama Anda",
+      "businessName": "Nama Bisnis",
+      "industry": "Industri",
+      "email": "Email",
+      "phone": "Telepon",
+      "salesChannel": "Saluran Penjualan",
+      "needs": "Kebutuhan Bisnis",
+      "social": "Media Sosial & Marketplace",
+      "submit": "Kirim",
+      "success": "Terima kasih! Tim kami akan segera menghubungi Anda.",
+      "error": "Mohon isi semua field yang wajib dengan benar."
+    }
+  },
+  "footer": {
+    "company": "Perusahaan",
+    "newsletter": "Newsletter",
+    "subscribe": "Berlangganan",
+    "newsletterSuccess": "Terima kasih, email Anda telah dikirim.",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat & Ketentuan",
+    "copyright": "© 2026 PT. Cerita Restock Teknologi Amannah. Hak cipta dilindungi."
+  },
+  "common": {
+    "skipToContent": "Lewati ke konten",
+    "home": "Beranda",
+    "download": "Unduh",
+    "apply": "Lamar"
+  }
+}

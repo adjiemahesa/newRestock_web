@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RestockTech — SME-Focused Financial & Technology Platform</title>
+  <meta name="description" content="RestockTech is an SME-focused financial and technology partner offering digital products and ecosystem that grow with our client needs.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="RestockTech — SME-Focused Financial & Technology Platform">
+  <meta property="og:description" content="We are SME-focused financial and technology partner offering digital products and ecosystem that grow with our client needs.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://restock.tech/en/">
+  <meta property="og:image" content="assets/images/og-image.png">
+  
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="en" href="https://restock.tech/en/">
+  <link rel="alternate" hreflang="id" href="https://restock.tech/id/">
+  
+  <!-- Canonical -->
+  <link rel="canonical" href="https://restock.tech/en/">
+  
+  <!-- Fonts: Mulish (body) + Teko (heading) per PRD -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;500;600;700;800&family=Teko:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'bg-main': '#FFFFFF',
+            'bg-alt': '#F5F5F5',
+            surface: '#FFFFFF',
+            'surface-dark': '#010947',
+            'card-border': '#E5E7EB',
+            primary: '#010947',
+            secondary: '#000000',
+            accent: '#010947',
+            'text-body': '#757575',
+            'text-heading': '#000000',
+            'text-light': '#FFFFFF',
+            'text-muted': '#9CA3AF',
+          },
+          fontFamily: {
+            heading: ['Teko', 'Roboto', 'sans-serif'],
+            body: ['Mulish', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+          },
+          borderRadius: {
+            card: '15px',
+            featured: '12px',
+            pill: '9999px',
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.6s ease-out forwards',
+            'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+            'slide-in-left': 'slideInLeft 0.6s ease-out forwards',
+            'slide-in-right': 'slideInRight 0.6s ease-out forwards',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(24px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            slideInLeft: {
+              '0%': { opacity: '0', transform: 'translateX(-24px)' },
+              '100%': { opacity: '1', transform: 'translateX(0)' },
+            },
+            slideInRight: {
+              '0%': { opacity: '0', transform: 'translateX(24px)' },
+              '100%': { opacity: '1', transform: 'translateX(0)' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/custom.css">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RestockTech",
+    "legalName": "PT. Cerita Restock Teknologi Amannah",
+    "url": "https://restock.tech",
+    "description": "SME-focused financial and technology partner offering digital products and ecosystem.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sequis Tower Level 19 Unit 6B, Jl. Jenderal Sudirman Kav. 71",
+      "addressLocality": "Jakarta Selatan",
+      "addressRegion": "DKI Jakarta",
+      "postalCode": "12190",
+      "addressCountry": "ID"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+62-21-40001048",
+      "email": "marketing@restock.tech",
+      "contactType": "sales"
+    },
+    "sameAs": [
+      "https://linkedin.com/company/97441388",
+      "https://instagram.com/restock.tech"
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-bg-main text-text-body font-body antialiased">
+
+  <!-- Skip to content -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-primary focus:text-text-light focus:px-4 focus:py-2 focus:rounded-pill focus:font-medium">
+    Skip to content
+  </a>
+
+  <!-- Navbar placeholder -->
+  <div id="navbar"></div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-hero">
+      
+      <!-- Decorative elements -->
+      <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-white/5 rounded-full blur-[120px]"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-80 h-80 bg-primary/30 rounded-full blur-[100px]"></div>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-8 lg:px-16 text-center py-32 lg:py-40">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-white/10 backdrop-blur-sm mb-8">
+          <span class="w-2 h-2 rounded-full bg-accent animate-pulse" style="background-color: #36F4A4;"></span>
+          <span class="text-sm font-medium tracking-wide text-white/80">SME-Focused Fintech Platform</span>
+        </div>
+        
+        <!-- Heading -->
+        <h1 class="font-heading text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-medium leading-none tracking-tight mb-6 text-white" data-i18n="hero.title">
+          We are SME-focused<br>
+          <span style="color: #36F4A4;">financial & technology</span><br>
+          partner
+        </h1>
+        
+        <!-- Subtitle -->
+        <p class="text-lg sm:text-xl text-white/70 max-w-2xl mx-auto mb-10 leading-relaxed" data-i18n="hero.subtitle">
+          Offering digital products and ecosystem that grow with our client needs — from P2P Lending to Supply Chain Solutions.
+        </p>
+        
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#contact" class="group inline-flex items-center gap-2 px-6 py-3 bg-white text-primary font-semibold rounded-pill transition-all duration-200 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary">
+            Learn More
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <a href="#products" class="inline-flex items-center gap-2 px-6 py-3 bg-transparent text-white font-semibold border-2 border-white rounded-pill transition-all duration-200 hover:bg-white hover:text-primary focus:outline-none focus:ring-2 focus:ring-white">
+            Our Business
+          </a>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/50 animate-bounce">
+        <span class="text-xs tracking-widest uppercase">Scroll</span>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+      </div>
+    </section>
+
+    <!-- ========== HOW WE DID IT — METHODOLOGY CAROUSEL ========== -->
+    <section id="methodology" class="relative bg-bg-alt py-20 lg:py-32 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 lg:px-16">
+        <!-- Section header -->
+        <div class="text-center mb-16">
+          <span class="text-sm font-semibold tracking-widest uppercase text-primary mb-4 block">Methodology</span>
+          <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-text-heading" data-i18n="methodology.title">How We Did It</h2>
+        </div>
+
+        <!-- Carousel -->
+        <div class="relative">
+          <div id="carousel-track" class="flex transition-transform duration-500 ease-in-out">
+            
+            <!-- Slide 1: GrowthHacking -->
+            <div class="carousel-slide min-w-full">
+              <div class="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+                <div class="relative">
+                  <div class="aspect-square max-w-md mx-auto rounded-featured bg-white border border-card-border p-8 lg:p-12 flex items-center justify-center shadow-card">
+                    <div class="text-center">
+                      <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary/10 flex items-center justify-center">
+                        <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                      </div>
+                      <h3 class="text-4xl font-heading font-medium text-primary">01</h3>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-heading text-2xl sm:text-3xl font-medium mb-4 text-text-heading">GrowthHacking</h3>
+                  <p class="text-text-body leading-relaxed mb-6">Growth-focused solutions that support lean businesses through inventory-based lending. We help SMEs scale faster with data-driven strategies and agile financial products.</p>
+                  <ul class="space-y-3">
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Growth-focused solutions</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Support lean businesses</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Inventory-based lending model</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: GoodKarma -->
+            <div class="carousel-slide min-w-full">
+              <div class="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+                <div class="relative">
+                  <div class="aspect-square max-w-md mx-auto rounded-featured bg-white border border-card-border p-8 lg:p-12 flex items-center justify-center shadow-card">
+                    <div class="text-center">
+                      <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary/10 flex items-center justify-center">
+                        <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                      </div>
+                      <h3 class="text-4xl font-heading font-medium text-primary">02</h3>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-heading text-2xl sm:text-3xl font-medium mb-4 text-text-heading">GoodKarma</h3>
+                  <p class="text-text-body leading-relaxed mb-6">Built on good intentions and customer stickiness. We foster long-term relationships with recurring borrowers who trust our ecosystem for their continued growth.</p>
+                  <ul class="space-y-3">
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Good intentions at the core</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Customer stickiness & loyalty</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Recurring borrowers ecosystem</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: LearningSystem -->
+            <div class="carousel-slide min-w-full">
+              <div class="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+                <div class="relative">
+                  <div class="aspect-square max-w-md mx-auto rounded-featured bg-white border border-card-border p-8 lg:p-12 flex items-center justify-center shadow-card">
+                    <div class="text-center">
+                      <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary/10 flex items-center justify-center">
+                        <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                      </div>
+                      <h3 class="text-4xl font-heading font-medium text-primary">03</h3>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-heading text-2xl sm:text-3xl font-medium mb-4 text-text-heading">LearningSystem</h3>
+                  <p class="text-text-body leading-relaxed mb-6">Big data optimization with open API credit scoring and real-time data processing. Our system continuously learns and adapts to provide better insights.</p>
+                  <ul class="space-y-3">
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Big data optimization</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Open API credit scoring</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Real-time data processing</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4: ConnectedSolution -->
+            <div class="carousel-slide min-w-full">
+              <div class="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+                <div class="relative">
+                  <div class="aspect-square max-w-md mx-auto rounded-featured bg-white border border-card-border p-8 lg:p-12 flex items-center justify-center shadow-card">
+                    <div class="text-center">
+                      <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-primary/10 flex items-center justify-center">
+                        <svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+                      </div>
+                      <h3 class="text-4xl font-heading font-medium text-primary">04</h3>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-heading text-2xl sm:text-3xl font-medium mb-4 text-text-heading">ConnectedSolution</h3>
+                  <p class="text-text-body leading-relaxed mb-6">We identify the full value chain, connect solution partners, and aggregate data to create a seamless ecosystem for every SME in our network.</p>
+                  <ul class="space-y-3">
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Value chain identification</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Solution partners network</span></li>
+                    <li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0"></span><span class="text-text-body">Comprehensive data aggregation</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="flex items-center justify-center gap-6 mt-12">
+            <button id="carousel-prev" class="w-12 h-12 rounded-full border border-card-border flex items-center justify-center text-text-muted hover:text-primary hover:border-primary transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary" aria-label="Previous slide">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            
+            <div id="carousel-dots" class="flex gap-2">
+              <button class="carousel-dot w-3 h-3 rounded-full bg-primary transition-all duration-200" data-index="0" aria-label="Go to slide 1"></button>
+              <button class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-200" data-index="1" aria-label="Go to slide 2"></button>
+              <button class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-200" data-index="2" aria-label="Go to slide 3"></button>
+              <button class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-200" data-index="3" aria-label="Go to slide 4"></button>
+            </div>
+
+            <button id="carousel-next" class="w-12 h-12 rounded-full border border-card-border flex items-center justify-center text-text-muted hover:text-primary hover:border-primary transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary" aria-label="Next slide">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY WE DO IT ========== -->
+    <section id="why" class="bg-bg-main py-20 lg:py-32">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 lg:px-16">
+        <div class="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <!-- Image / Visual -->
+          <div class="relative">
+            <div class="aspect-[4/3] rounded-featured bg-white border border-card-border overflow-hidden shadow-card">
+              <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-bg-alt flex items-center justify-center">
+                <div class="text-center p-8">
+                  <div class="w-24 h-24 mx-auto mb-6 rounded-full bg-primary/10 flex items-center justify-center">
+                    <svg class="w-12 h-12 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                  </div>
+                  <p class="text-xl font-heading font-medium text-text-heading/80 italic">"Democratizing access to finance for Indonesia's SMEs"</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div>
+            <span class="text-sm font-semibold tracking-widest uppercase text-primary mb-4 block">Our Purpose</span>
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight mb-8 text-text-heading">Why We<br>Do It</h2>
+            
+            <div class="space-y-4">
+              <div class="flex items-start gap-4 p-4 rounded-card bg-white border border-card-border shadow-card">
+                <div class="w-10 h-10 shrink-0 rounded-lg bg-primary/10 flex items-center justify-center mt-0.5">
+                  <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold mb-1 text-text-heading">Access to Working Capital</h4>
+                  <p class="text-text-body text-sm leading-relaxed">SMEs struggle to secure working capital financing, stunting their business growth potential.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-card bg-white border border-card-border shadow-card">
+                <div class="w-10 h-10 shrink-0 rounded-lg bg-primary/10 flex items-center justify-center mt-0.5">
+                  <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold mb-1 text-text-heading">Affordable Supply Chain</h4>
+                  <p class="text-text-body text-sm leading-relaxed">Lack of affordable supply chain solutions leads to inefficient operations for small businesses.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-card bg-white border border-card-border shadow-card">
+                <div class="w-10 h-10 shrink-0 rounded-lg bg-primary/10 flex items-center justify-center mt-0.5">
+                  <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold mb-1 text-text-heading">Optimized Credit Scoring</h4>
+                  <p class="text-text-body text-sm leading-relaxed">Unoptimized SME credit scoring results in high credit risk for lenders and limited access for borrowers.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-card bg-white border border-card-border shadow-card">
+                <div class="w-10 h-10 shrink-0 rounded-lg bg-primary/10 flex items-center justify-center mt-0.5">
+                  <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold mb-1 text-text-heading">Data Fragmentation</h4>
+                  <p class="text-text-body text-sm leading-relaxed">Fragmented business data leads to slow decision-making and missed opportunities for growth.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRODUCTS / OUR BUSINESS ========== -->
+    <section id="products" class="bg-bg-alt py-20 lg:py-32">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 lg:px-16">
+        <!-- Section header -->
+        <div class="text-center mb-16">
+          <span class="text-sm font-semibold tracking-widest uppercase text-primary mb-4 block">Ecosystem</span>
+          <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight mb-4 text-text-heading" data-i18n="products.title">Our Products</h2>
+          <p class="text-text-body text-lg max-w-2xl mx-auto">A closed-loop ecosystem from financing to data analytics, designed to grow with your business.</p>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- P2P Lending -->
+          <a href="pages/business/p2p-lending.html" class="group p-6 rounded-card bg-white border border-card-border shadow-card hover:shadow-card-hover hover:border-primary/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 mb-6 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+              <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2 text-text-heading">P2P Lending</h3>
+            <p class="text-text-body text-sm leading-relaxed mb-4">Inventory-based financing as our core business model, empowering SMEs to restock and grow.</p>
+            <span class="inline-flex items-center gap-1 text-primary text-sm font-semibold">
+              Learn more
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+
+          <!-- IT Solution -->
+          <a href="pages/business/it-solution.html" class="group p-6 rounded-card bg-white border border-card-border shadow-card hover:shadow-card-hover hover:border-primary/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 mb-6 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+              <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2 text-text-heading">IT Solution</h3>
+            <p class="text-text-body text-sm leading-relaxed mb-4">Integrated e-commerce solutions and credit scoring partnership for modern businesses.</p>
+            <span class="inline-flex items-center gap-1 text-primary text-sm font-semibold">
+              Learn more
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+
+          <!-- Supply Chain Solution -->
+          <a href="pages/business/supply-chain-solution.html" class="group p-6 rounded-card bg-white border border-card-border shadow-card hover:shadow-card-hover hover:border-primary/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 mb-6 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+              <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2 text-text-heading">Supply Chain</h3>
+            <p class="text-text-body text-sm leading-relaxed mb-4">Warehouse, fulfilment, and supplier aggregation services for seamless operations.</p>
+            <span class="inline-flex items-center gap-1 text-primary text-sm font-semibold">
+              Learn more
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+
+          <!-- Big Data Aggregator -->
+          <a href="pages/business/big-data-aggregator.html" class="group p-6 rounded-card bg-white border border-card-border shadow-card hover:shadow-card-hover hover:border-primary/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 mb-6 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+              <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2 text-text-heading">Big Data</h3>
+            <p class="text-text-body text-sm leading-relaxed mb-4">Multi-data aggregation, validation, and robust SME credit scoring for lending partners.</p>
+            <span class="inline-flex items-center gap-1 text-primary text-sm font-semibold">
+              Learn more
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATS / TRUST SECTION ========== -->
+    <section id="stats" class="bg-surface-dark py-20 lg:py-32">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 lg:px-16">
+        <div class="text-center mb-16">
+          <span class="text-sm font-semibold tracking-widest uppercase text-white/60 mb-4 block">Impact</span>
+          <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-white">Growing Together</h2>
+        </div>
+        
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+          <div class="text-center">
+            <p class="text-4xl sm:text-5xl lg:text-6xl font-heading font-medium text-white mb-2">500<span class="text-2xl">+</span></p>
+            <p class="text-white/60 text-sm sm:text-base">SMEs Funded</p>
+          </div>
+          <div class="text-center">
+            <p class="text-4xl sm:text-5xl lg:text-6xl font-heading font-medium text-white mb-2">50<span class="text-2xl">M+</span></p>
+            <p class="text-white/60 text-sm sm:text-base">Loans Disbursed</p>
+          </div>
+          <div class="text-center">
+            <p class="text-4xl sm:text-5xl lg:text-6xl font-heading font-medium text-white mb-2">70<span class="text-2xl">%</span></p>
+            <p class="text-white/60 text-sm sm:text-base">Customer Retention</p>
+          </div>
+          <div class="text-center">
+            <p class="text-4xl sm:text-5xl lg:text-6xl font-heading font-medium text-white mb-2">< 5<span class="text-2xl">%</span></p>
+            <p class="text-white/60 text-sm sm:text-base">NPL Ratio</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA + LEAD CAPTURE FORM ========== -->
+    <section id="contact" class="bg-bg-alt py-20 lg:py-32">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 lg:px-16">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+          
+          <!-- CTA Text -->
+          <div class="flex flex-col justify-center">
+            <span class="text-sm font-semibold tracking-widest uppercase text-primary mb-4 block">Get Started</span>
+            <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight mb-6 text-text-heading">Ready to<br>Grow With Us?</h2>
+            <p class="text-text-body text-lg leading-relaxed mb-8">Join hundreds of SMEs who have scaled their business with RestockTech's integrated financial and technology ecosystem.</p>
+            
+            <div class="space-y-4">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <span class="text-text-body">Quick approval process</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <span class="text-text-body">Competitive interest rates</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <span class="text-text-body">Integrated supply chain support</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lead Capture Form -->
+          <div class="p-6 sm:p-8 rounded-featured bg-white border border-card-border shadow-card">
+            <form id="lead-form" class="space-y-5" novalidate>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="first_name" class="block text-sm font-medium text-text-heading mb-1.5">Your Name <span class="text-primary">*</span></label>
+                  <input type="text" id="first_name" name="first_name" required placeholder="Your name" autocomplete="off"
+                    class="w-full px-4 py-3 bg-bg-alt border border-card-border rounded-card text-text-heading placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                </div>
+                <div>
+                  <label for="business_name" class="block text-sm font-medium text-text-heading mb-1.5">Business Name <span class="text-primary">*</span></label>
+                  <input type="text" id="business_name" name="business_name" required placeholder="Business Name" autocomplete="off"
+                    class="w-full px-4 py-3 bg-bg-alt border border-card-border rounded-card text-text-heading placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                </div>
+              </div>
+
+              <div>
+                <label for="location" class="block text-sm font-medium text-text-heading mb-1.5">Industry <span class="text-primary">*</span></label>
+                <input type="text" id="location" name="location" required placeholder="ex: FMCG, Fashion, Skincare, etc" autocomplete="off"
+                  class="w-full px-4 py-3 bg-bg-alt border border-card-border rounded-card text-text-heading placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="email" class="block text-sm font-medium text-text-heading mb-1.5">Email <span class="text-primary">*</span></label>
+                  <input type="email" id="email" name="email" required placeholder="Email" autocomplete="off"
+                    class="w-full px-4 py-3 bg-bg-alt border border-card-border rounded-card text-text-heading placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                </div>
+                <div>
+                  <label for="phone" class="block text-sm font-medium text-text-heading mb-1.5">Phone <span class="text-primary">*</span></label>
+                  <input type="tel" id="phone" name="phone" required placeholder="Phone" autocomplete="off"
+                    class="w-full px-4 py-3 bg-bg-alt border border-card-border rounded-card text-text-heading placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                </div>
+              </div>
+
+              <div>
+                <label for="sc" class="block text-sm font-medium text-text-heading mb-1.5">Sales Channel <span class="text-primary">*</span></label>
+                <select id="sc" name="sc" required
+                  class="w-full px-4 py-3 bg-bg-alt border border-card-border rounded-card text-text-heading focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all appearance-none cursor-pointer">
+                  <option value="" disabled selected class="text-text-muted">Select sales channel</option>
+                  <option value="B2B">B2B</option>
+                  <option value="B2C">B2C</option>
+                  <option value="B2B, B2C">B2B & B2C</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="ig" class="block text-sm font-medium text-text-heading mb-1.5">Business Needs</label>
+                <textarea id="ig" name="ig" rows="3" placeholder="Let us know your business needs..." autocomplete="off"
+                  class="w-full px-4 py-3 bg-bg-alt border border-card-border rounded-card text-text-heading placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none"></textarea>
+              </div>
+
+              <div>
+                <label for="fb" class="block text-sm font-medium text-text-heading mb-1.5">Social Media & Marketplace</label>
+                <textarea id="fb" name="fb" rows="2" placeholder="Let us know your social media & marketplace link" autocomplete="off"
+                  class="w-full px-4 py-3 bg-bg-alt border border-card-border rounded-card text-text-heading placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none"></textarea>
+              </div>
+
+              <button type="submit" id="lead-submit"
+                class="w-full py-3 px-6 bg-primary text-text-light font-semibold rounded-pill hover:bg-primary/90 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-white">
+                Submit
+              </button>
+
+              <!-- Success message -->
+              <div id="lead-success" class="hidden p-4 rounded-card bg-primary/10 border border-primary/20 text-center">
+                <p class="text-primary font-semibold">Thank you! Our team will get in contact with you shortly.</p>
+              </div>
+
+              <!-- Error message -->
+              <div id="lead-error" class="hidden p-4 rounded-card bg-red-50 border border-red-200 text-center">
+                <p class="text-red-600 font-semibold">Please fill all required fields correctly.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer placeholder -->
+  <div id="footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/utils/load-component.js"></script>
+  <script src="js/utils/i18n.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/components/carousel.js"></script>
+  <script src="js/components/form.js"></script>
+  <script src="js/components/newsletter.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
