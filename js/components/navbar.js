@@ -30,19 +30,25 @@ function initNavbar() {
   if (!header) return;
 
   // ---- Sticky Navbar ----
+  const logo = document.getElementById('navbar-logo');
   let lastScroll = 0;
-  
+
+  // Set initial logo state
+  if (logo) logo.classList.toggle('logo-inverted', window.scrollY <= 50);
+
   window.addEventListener('scroll', () => {
     const currentScroll = window.scrollY;
-    
-    if (currentScroll > 50) {
+    const isScrolled = currentScroll > 50;
+
+    if (isScrolled) {
       header.classList.add('navbar-scrolled');
       header.classList.remove('navbar-transparent');
     } else {
       header.classList.remove('navbar-scrolled');
       header.classList.add('navbar-transparent');
     }
-    
+
+    if (logo) logo.classList.toggle('logo-inverted', !isScrolled);
     lastScroll = currentScroll;
   }, { passive: true });
 
@@ -151,5 +157,7 @@ function initNavbar() {
     header.querySelectorAll('a[href="#contact"]').forEach(link => {
       link.setAttribute('href', prefix + 'index.html#contact');
     });
+    // Fix logo image path for sub-pages
+    if (logo) logo.src = prefix + 'assets/images/RestockTech_logo.png';
   }
 }
